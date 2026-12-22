@@ -30,7 +30,7 @@ I searched Scopus, mapped **783 documents (1988–2026)** and analysed growth, l
 ## Figures
 
 **1. Publications per year**
-![Publications per year](figures/01_publications_per_year.jpg)
+![Publications per year](figures/01_publications_per_year.webp)
 
 **2. Top 10 countries**
 ![Top countries](figures/02_top_countries.jpg)
